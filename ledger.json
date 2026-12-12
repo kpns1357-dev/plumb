@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "id": "G1",
+      "question": "What is this site for, in one sentence?",
+      "recommended": null,
+      "answer": {
+        "value": "Dock scheduling for warehouses",
+        "source": "user",
+        "at": "2026-12-12T11:56:09.900Z"
+      },
+      "status": "answered",
+      "blocks": [
+        "PRD"
+      ],
+      "supersedes": null
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "noImplicitOverride": true,
+    "skipLibCheck": true,
+    "noEmit": true,
+    "types": ["node"],
+    "paths": {
+      "@plumb/core": ["./packages/core/src/index.ts"],
+      "@plumb/tokens": ["./packages/tokens/src/index.ts"],
+      "@plumb/providers": ["./packages/providers/src/index.ts"],
+      "@plumb/lint": ["./packages/lint/src/index.ts"],
+      "@plumb/interview": ["./packages/interview/src/index.ts"]
+    }
+  },
+  "include": ["packages/*/src/**/*.ts", "packages/*/test/**/*.ts", "apps/*/src/**/*.ts"]
+}
